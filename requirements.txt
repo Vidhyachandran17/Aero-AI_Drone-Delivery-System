@@ -1,0 +1,18 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+opencv-python
+pillow
+ultralytics       # YOLOv8 (pip install ultralytics)
+boto3
+psycopg2-binary
+sqlalchemy
+langchain
+openai            # or your LLM provider
+python-dotenv
+reportlab         # PDF gen
+fastapi           # optional for microservices
+uvicorn

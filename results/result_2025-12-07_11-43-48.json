@@ -1,0 +1,17 @@
+{
+    "inputs": {
+        "distance_km": 10.0,
+        "payload_kg": 10.0,
+        "wind_speed": 5.0
+    },
+    "image_path": "D:\\Users\\Vidhya R\\Desktop\\AeroAI\\sample_images\\drone.jpg",
+    "output": {
+        "ETA_prediction_minutes": 44.14,
+        "drone_detection": [
+            {
+                "label": "airplane",
+                "confidence": 0.484
+            }
+        ]
+    }
+}
